@@ -1,0 +1,20 @@
+CoverFive.universalPeriodicUpper : CoverFive.UniversalPeriodicUpper
+CoverFive.fivePointMaximum : CoverFive.FivePointMaximum
+CoverFive.bjrFivePointMaximum : IsGreatest {δ | ∃ S, S.card = 5 ∧ CoverFive.BJR.finiteDensity S = δ} (3 / 11)
+def CoverFive.UniversalPeriodicUpper : Prop :=
+∀ (S : Finset ℤ), S.card = 5 → CoverFive.PeriodicBound S
+def CoverFive.FivePointMaximum : Prop :=
+IsGreatest {δ | ∃ S, S.card = 5 ∧ CoverFive.coveringDensity S = δ} (3 / 11)
+def CoverFive.PeriodicBound : Finset ℤ → Prop :=
+fun S => ∃ q, 0 < q ∧ ∃ C ⊆ Finset.range q, 11 * C.card ≤ 3 * q ∧ CoverFive.Covers S (CoverFive.periodSet q C)
+'CoverFive.R2Prime.prime_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverFive.R2SignedBand.signed_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverFive.R2GridBand.grid_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverFive.R2Partition.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverFive.compositeResiduals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverFive.s0_density_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverFive.BJR.coveringDensity_eq_finiteDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverFive.BJR.coveringDensity_eq_inf_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverFive.universalPeriodicUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverFive.fivePointMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoverFive.bjrFivePointMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]

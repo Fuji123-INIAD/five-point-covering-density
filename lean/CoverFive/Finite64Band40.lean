@@ -1,0 +1,331 @@
+import CoverFive.FiniteBook
+
+namespace CoverFive.Finite
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+private theorem r64_40_0 : RowBound 64 40 0 3 :=
+  rowBound_of_block (width := 10) (data := 0xd) witnessBook_valid (by decide)
+private theorem r64_40_3 : RowBound 64 40 3 6 :=
+  rowBound_of_block (width := 10) (data := 0xd01806034060180603412) witnessBook_valid (by decide)
+private theorem r64_40_6 : RowBound 64 40 6 9 :=
+  rowBound_of_block (width := 10) (data := 0x24414034040a00d05c65034510980d0980d03c0603408) witnessBook_valid (by decide)
+private theorem r64_40_9 : RowBound 64 40 9 12 :=
+  rowBound_of_block (width := 10) (data := 0x3d128200781e034480640d46cb0034650540d4c804034142c0b00e00d2c02603426) witnessBook_valid (by decide)
+private theorem r64_40_12 : RowBound 64 40 12 15 :=
+  rowBound_of_block (width := 10) (data := 0x3412068041144307806018060a40d0480d0340d0340d0340d018060340d03422050b005c1e0200d01812035dd) witnessBook_valid (by decide)
+private theorem r64_40_15 : RowBound 64 40 15 18 :=
+  rowBound_of_block (width := 10) (data := 0xd03c0603408654151281421c380340f0180d0200d018060340d0340d0340d0340d034060180d0180601845114b00109d03c0d1dc0601806) witnessBook_valid (by decide)
+private theorem r64_40_18 : RowBound 64 40 18 21 :=
+  rowBound_of_block (width := 10) (data := 0x46cd66580d46cd60341949cd62c21746cd6034b40640d19cc70500d01077034171440d2c0324fc140340431c0d05c39034c50a40d724260f4260a0264740d20067034d6) witnessBook_valid (by decide)
+private theorem r64_40_21 : RowBound 64 40 21 24 :=
+  rowBound_of_block (width := 10) (data := 0x620513a05c280200d018120341e078142c0177b808034060480d4489835898098e2034440780d0781e139964744e4880d3e826034260640d58015035b80100d050190c838034510540d6e80403414) witnessBook_valid (by decide)
+private theorem r64_40_24 : RowBound 64 40 24 27 :=
+  rowBound_of_block (width := 10) (data := 0x18060181e079270102603c0d3f40601806245972c0040780f034ca018060180d048f5010d628861018060184a034121280465a1813806018064880d0480d0340d0340d0340d018060340d0340d0340d0340d034060180d0340d) witnessBook_valid (by decide)
+private theorem r64_40_27 : RowBound 64 40 27 30 :=
+  rowBound_of_block (width := 10) (data := 0x650341a1c80d0781e064d6260290680d114450341906a192c01e07872034510640d3580d03c0603408078152c41419c380340f0180d0204a054380501e0780d03c0603408034060180d0340d0340d0340d0340d018060340d0340d0340d0340d034060180d) witnessBook_valid (by decide)
+private theorem r64_40_30 : RowBound 64 40 30 33 :=
+  rowBound_of_block (width := 10) (data := 0x2c00d06815034430100d051330e052034390540d10c04034142461a2c00d86415034740100d0504a2c038034b06580d2c0260e0b02c0b01140d11445034b0128b0098b009838034b02c00d2c0190500d0104a034170f40d0643219c14034041140d05c190344a080910500d0103d03417) witnessBook_valid (by decide)
+private theorem r64_40_33 : RowBound 64 40 33 36 :=
+  rowBound_of_block (width := 10) (data := 0xd0340d0340d0340d018060340d0340d0340d0340d034060180d0340d0340d0340d0340d018060340d0344a0504505c450200d01812034771dc1446c1776408034060480d11445050b005c530200d018120351b0e445114291140d0984a03443098773593f1dc390344a10c0d11426114260a0261280d1dc77034d6) witnessBook_valid (by decide)
+private theorem r64_40_36 : RowBound 64 40 36 39 :=
+  rowBound_of_block (width := 10) (data := 0x34060180d0340d0340d0340d0340d018060340d0340d0340d0340d034060180d0340d0340d0340d0340d01806034060180609874098040780f0341e0180601a1c664d60102603c0d28806018060783d2c0047ac0f03448018060180d04877010387741e018060184a034123d4046589886c06018060780d0481e010380e091018060193403412) witnessBook_valid (by decide)
+private theorem r64_40_39 : RowBound 64 40 39 40 :=
+  rowBound_of_block (width := 10) (data := 0x340f0180d0202605426050190e00d03c06034083581506414099960340f0180d02019054b00511b0e00d03c0603408) witnessBook_valid (by decide)
+private theorem top64_40 : TopBound 64 40 41 := singleTop (joinRows (joinRows (joinRows r64_40_0 (joinRows r64_40_3 r64_40_6)) (joinRows (joinRows r64_40_9 r64_40_12) (joinRows r64_40_15 r64_40_18))) (joinRows (joinRows r64_40_21 (joinRows r64_40_24 r64_40_27)) (joinRows (joinRows r64_40_30 r64_40_33) (joinRows r64_40_36 r64_40_39))))
+private theorem r64_41_0 : RowBound 64 41 0 3 :=
+  rowBound_of_block (width := 10) (data := 0x15) witnessBook_valid (by decide)
+private theorem r64_41_3 : RowBound 64 41 3 6 :=
+  rowBound_of_block (width := 10) (data := 0x101806010080340400011) witnessBook_valid (by decide)
+private theorem r64_41_6 : RowBound 64 41 6 9 :=
+  rowBound_of_block (width := 10) (data := 0xc1e0784307803078000340400c0005c110480003c0e) witnessBook_valid (by decide)
+private theorem r64_41_9 : RowBound 64 41 9 12 :=
+  rowBound_of_block (width := 10) (data := 0x2c01e078001dcca14400144140500005014034000500d04c1e0781e308b065823) witnessBook_valid (by decide)
+private theorem r64_41_12 : RowBound 64 41 12 15 :=
+  rowBound_of_block (width := 10) (data := 0x2011000141141e00006018080000804401144140e04300c0f01801020030544f0343200c17038010100305486) witnessBook_valid (by decide)
+private theorem r64_41_15 : RowBound 64 41 15 18 :=
+  rowBound_of_block (width := 10) (data := 0x110480600c0e30c142c003050690441200c0f0380a0180601045050230780d0442902806018040000d01043001f3078040000a10c0800004) witnessBook_valid (by decide)
+private theorem r64_41_18 : RowBound 64 41 18 21 :=
+  rowBound_of_block (width := 10) (data := 0x7281b21c2910c7700486328140781e078430045206cd60a400531936e000288c725c007241e07800278a264c0074403034001280d00c00034b0078000500d0100000c17) witnessBook_valid (by decide)
+private theorem r64_41_21 : RowBound 64 41 21 24 :=
+  rowBound_of_block (width := 10) (data := 0x341e0780000c040100005403078000781e00c000100404400078140780000c430780007803078000501e00c0010c1e078000781e00414034140500d0501400414050140500d05014004140500d) witnessBook_valid (by decide)
+private theorem r64_41_24 : RowBound 64 41 24 27 :=
+  rowBound_of_block (width := 10) (data := 0x200d00043034ca000040480a00008034040000d3081e00012028430000d010080441e0512738826018060201a02011144141481e298060180807c080441510c1410ce20340f0180d0204305443051960780d03c060340810c15) witnessBook_valid (by decide)
+private theorem r64_41_27 : RowBound 64 41 27 30 :=
+  rowBound_of_block (width := 10) (data := 0x1034042980d05c1e03401424700500d01055034011880d3c41e07814034012980d05c030480603c0e00c01149b105003044120180100c510503804c03148010480600c0e000060180300014098e2000112680a000030103d0001300c0d000260280300004) witnessBook_valid (by decide)
+private theorem r64_41_30 : RowBound 64 41 30 33 :=
+  rowBound_of_block (width := 10) (data := 0x5014034030500d0501400c140501405003050140341400c0d0501405003034140500d00c1403400334510b0002c0430780005086278000244510c00138322c00008c43078000a4c22c000218621e8002501f1dc00078142d000128b007c00115c670c0005032078001a077250000f432) witnessBook_valid (by decide)
+private theorem r64_41_33 : RowBound 64 41 33 36 :=
+  rowBound_of_block (width := 10) (data := 0x6c1410c000340f018000201e054000521e25c0003c060340010c15114000781e034000180d02000054970340007c170380001011054000780d1dc0005c0e010000441507c00034320780003804010000547700c43114430c403838262c01e00c1406c9e12803875d12683100c4305045078031441b10c5100c77) witnessBook_valid (by decide)
+private theorem r64_41_36 : RowBound 64 41 36 39 :=
+  rowBound_of_block (width := 10) (data := 0xc060000410c030001e034110000a01806000030501e0000d00c1e0000601803000140781e000110780a00003010010340400c0d0781e010010281e0200d00c1e03401078030480a0780800c010780d07803010120280100c0d01008044aa050450c801018060206902011078014499354406018080a0010443a0501e07855018010217a02011) witnessBook_valid (by decide)
+private theorem r64_41_39 : RowBound 64 41 39 41 :=
+  rowBound_of_block (width := 10) (data := 0x14034040780d05c43034b00f41a0500d01122034170780d358a209814034040680d05c3d0359610c1e0500d0102603417000120180f0007705086000140e0110000603c0e00014078a2000dd044120000f0383c000520781400011048060000e) witnessBook_valid (by decide)
+private theorem top64_41 : TopBound 64 41 42 := singleTop (joinRows (joinRows (joinRows r64_41_0 (joinRows r64_41_3 r64_41_6)) (joinRows (joinRows r64_41_9 r64_41_12) (joinRows r64_41_15 r64_41_18))) (joinRows (joinRows r64_41_21 (joinRows r64_41_24 r64_41_27)) (joinRows (joinRows r64_41_30 r64_41_33) (joinRows r64_41_36 r64_41_39))))
+private theorem r64_42_0 : RowBound 64 42 0 3 :=
+  rowBound_of_block (width := 10) (data := 0x11b) witnessBook_valid (by decide)
+private theorem r64_42_3 : RowBound 64 42 3 6 :=
+  rowBound_of_block (width := 10) (data := 0x43000430f11d034ad07000) witnessBook_valid (by decide)
+private theorem r64_42_6 : RowBound 64 42 6 9 :=
+  rowBound_of_block (width := 10) (data := 0x64030781e0781e00c65000870980d000d6008030e061) witnessBook_valid (by decide)
+private theorem r64_42_9 : RowBound 64 42 9 12 :=
+  rowBound_of_block (width := 10) (data := 0x220000307877000ca00c33000c60501e07935328c60f814078000781e3280012c6c) witnessBook_valid (by decide)
+private theorem r64_42_12 : RowBound 64 42 12 15 :=
+  rowBound_of_block (width := 10) (data := 0x10c0210c2912c1e0980619002070433d5ce0005c12c1e000034900d0003800cc5050ad0786100877328d864061) witnessBook_valid (by decide)
+private theorem r64_42_15 : RowBound 64 42 15 18 :=
+  rowBound_of_block (width := 10) (data := 0x19000060e0450003e2b41e00038658fe00196148701c003114451c02600c0d3c57637c031dcfa0700011445114000781c260002606203400) witnessBook_valid (by decide)
+private theorem r64_42_18 : RowBound 64 42 18 21 :=
+  rowBound_of_block (width := 10) (data := 0x87c871487026002099c90985c1b01e0980210cb414a1f260c50019f07046000c7264140001e1d49e00046070c70001000c3d1980d18403724260782600c0d4706703403) witnessBook_valid (by decide)
+private theorem r64_42_21 : RowBound 64 42 21 24 :=
+  rowBound_of_block (width := 10) (data := 0x43000430781e000030781e0001e00c140001e078030004307843000620099f0982b0989810c5c0081e0781e078b414843008260ac2646c0000c381dc0012c03050000781e00c00658772d0000e014) witnessBook_valid (by decide)
+private theorem r64_42_24 : RowBound 64 42 24 27 :=
+  rowBound_of_block (width := 10) (data := 0x880d00c1e12c26388030cc19070a800dce1402212c030661f098ca00c0d184d60001e078c5000e2018f100092148770021612c1900006358740003e46c1e0781e078c5035960980d3d5241dc774d4670780d0781e034261dc26) witnessBook_valid (by decide)
+private theorem r64_42_27 : RowBound 64 42 27 30 :=
+  rowBound_of_block (width := 10) (data := 0x5d000fe0a40d000264c864000610e00d000430357e000294741e000f7034ca0000d1704e00c063e81e008031b04619c3800dce0084e7380313a210784e00826328060e003070008701e1d0001481c034001884a070001284e880000780d14800328e607000) witnessBook_valid (by decide)
+private theorem r64_42_30 : RowBound 64 42 30 33 :=
+  rowBound_of_block (width := 10) (data := 0x10c1410c384e0330f924050430e04305067658c63143810c140cc3e314140ac3849043170430506500003070c50002600c2600098118030004507043000c52c04e00003098770004e00c460006500862894771dc1e2d014008ad19e24114451158e0084e050ad07a231dc77009a4889e8) witnessBook_valid (by decide)
+private theorem r64_42_33 : RowBound 64 42 33 36 :=
+  rowBound_of_block (width := 10) (data := 0x19000c511445000261d00d0001e07826000702640d000190346400045098700001e034610000d398770004e05045114457744a0651d0f41e2d0142d16f0f4191c09828c4e114450511d0644e8983d138501dc4e31800114451140000c920980009803318003150100c0012c4b114005d4260780000d767cc0012c03) witnessBook_valid (by decide)
+private theorem r64_42_36 : RowBound 64 42 36 39 :=
+  rowBound_of_block (width := 10) (data := 0x78020781e0784300c1e03402078030781e10c1e00c020780d07803078430780200c1e0781e0340310c020781e00c100003d0982b0004e098740001e0780d0007412c26000260402600026034740001e0781e002270984e0000d09902138030e0450087000c637741e07803009961499800c067089800803114460781e00d7500996118030e052) witnessBook_valid (by decide)
+private theorem r64_42_39 : RowBound 64 42 39 42 :=
+  rowBound_of_block (width := 10) (data := 0x2200003079a80006200c14001a410c0300112089440004305043000030cd76000f300c6100014738030005209843000331491b0341e0780d1dc7710cb02b4292880d08996034430781e46ca21843e0347710c0d2b4224c8b00781e0780d2b46203461078000181e1c40014826474001b052070003e81e078000781c09800098710180031cc5170000781e078003140607000) witnessBook_valid (by decide)
+private theorem top64_42 : TopBound 64 42 43 := singleTop (joinRows (joinRows (joinRows r64_42_0 (joinRows r64_42_3 r64_42_6)) (joinRows (joinRows r64_42_9 r64_42_12) (joinRows r64_42_15 r64_42_18))) (joinRows (joinRows r64_42_21 (joinRows r64_42_24 r64_42_27)) (joinRows (joinRows r64_42_30 r64_42_33) (joinRows r64_42_36 r64_42_39))))
+private theorem r64_43_0 : RowBound 64 43 0 2 :=
+  rowBound_of_block (width := 10) (data := 0x0) witnessBook_valid (by decide)
+private theorem r64_43_2 : RowBound 64 43 2 4 :=
+  rowBound_of_block (width := 10) (data := 0x1705000) witnessBook_valid (by decide)
+private theorem r64_43_4 : RowBound 64 43 4 6 :=
+  rowBound_of_block (width := 10) (data := 0x8030000340803414) witnessBook_valid (by decide)
+private theorem r64_43_6 : RowBound 64 43 6 8 :=
+  rowBound_of_block (width := 10) (data := 0x3034010100d00c0001c0600c00) witnessBook_valid (by decide)
+private theorem r64_43_8 : RowBound 64 43 8 10 :=
+  rowBound_of_block (width := 10) (data := 0x1407800078740e0000500d05014034140500d) witnessBook_valid (by decide)
+private theorem r64_43_10 : RowBound 64 43 10 12 :=
+  rowBound_of_block (width := 10) (data := 0xba0e01400c9925c770c403050000501e078000c84b0e000) witnessBook_valid (by decide)
+private theorem r64_43_12 : RowBound 64 43 12 14 :=
+  rowBound_of_block (width := 10) (data := 0xd1480012c14034001380d05c0003403050140340100c0d0501403403) witnessBook_valid (by decide)
+private theorem r64_43_14 : RowBound 64 43 14 16 :=
+  rowBound_of_block (width := 10) (data := 0x8034011144b12c0d8a007020010200d050000500512c0005004018000201f05c00) witnessBook_valid (by decide)
+private theorem r64_43_16 : RowBound 64 43 16 18 :=
+  rowBound_of_block (width := 10) (data := 0x301c000101400c000e01405400020070180000c08030d100c450e07a05003020660200c00c0d) witnessBook_valid (by decide)
+private theorem r64_43_18 : RowBound 64 43 18 20 :=
+  rowBound_of_block (width := 10) (data := 0xd05014034140500d0501405014034140500d05014034000342401000050310c80003451054006980403400) witnessBook_valid (by decide)
+private theorem r64_43_20 : RowBound 64 43 20 22 :=
+  rowBound_of_block (width := 10) (data := 0x1680500000c3d12c0012c0346c000781400c0007c7712c00050140f8191600117452050be0c81e05001358ca2d03e0e014) witnessBook_valid (by decide)
+private theorem r64_43_22 : RowBound 64 43 22 24 :=
+  rowBound_of_block (width := 10) (data := 0x1405001034140500d0501403401050140500d05014034010500d05000658143280000c4b12c000500307800050b400c003284b0e000) witnessBook_valid (by decide)
+private theorem r64_43_24 : RowBound 64 43 24 26 :=
+  rowBound_of_block (width := 10) (data := 0x1705000078d6050000180c0200005c14330000e0140100003008070000500d0781e07814034045440d05c51034380e0740500d0101e034170e00d) witnessBook_valid (by decide)
+private theorem r64_43_26 : RowBound 64 43 26 28 :=
+  rowBound_of_block (width := 10) (data := 0x3031990344b00c260500d020030200c0700d00c4b12c1403403098080303800c000341400c000640d0c400020190200000c1912c000340301c006640800c00) witnessBook_valid (by decide)
+private theorem r64_43_28 : RowBound 64 43 28 30 :=
+  rowBound_of_block (width := 10) (data := 0x15034000100d050000f45d034000540d1140003414014008a40d88c00034c4010000500801c06010016593c2f4140543802001018040504a0c9dd050016580801c0601014) witnessBook_valid (by decide)
+private theorem r64_43_30 : RowBound 64 43 30 32 :=
+  rowBound_of_block (width := 10) (data := 0x141740100c770e077050031dc010503800c451145d1dc01128381dc1400cd61dc010e0030500005014034000500d0500005014034000500d0500003414050000500d050000341405000) witnessBook_valid (by decide)
+private theorem r64_43_32 : RowBound 64 43 32 34 :=
+  rowBound_of_block (width := 10) (data := 0x380e00015c4512c0012c38050001dc3e050000643812c0012c140c4000e014318000f96d12c0005003050380e03800c380e0140e0030e0140e03800c380e038050030e0380503800c384901f0e003) witnessBook_valid (by decide)
+private theorem r64_43_34 : RowBound 64 43 34 36 :=
+  rowBound_of_block (width := 10) (data := 0xd0643811414034040980d05c190354a0f4580500d010d1034178000d06432078140340425c0d05c190340005014034000500d0500003414050000500d050000341405000050140500003414050000501403400) witnessBook_valid (by decide)
+private theorem r64_43_36 : RowBound 64 43 36 38 :=
+  rowBound_of_block (width := 10) (data := 0x30340012c3800c005a007020000200d0500000cda0340001c03090000341400c000780d32800021990200000c170503a00c0105004018030201e05c0100d3c6581401003030013341700de00781e050010180c021e000c14) witnessBook_valid (by decide)
+private theorem r64_43_38 : RowBound 64 43 38 40 :=
+  rowBound_of_block (width := 10) (data := 0x801c01010140e01f128140540102007018040501e07801050150e00801c06010010e03812c140541e020010180405000030d1034000e077050000201e020000780d12c0008c14034008a808030000341e078000500d020000200c0e000) witnessBook_valid (by decide)
+private theorem r64_43_40 : RowBound 64 43 40 42 :=
+  rowBound_of_block (width := 10) (data := 0xd0500000c140500005003050000341400c000501403400050140500000c140340005003050000501400c000500d05000034150341e0100d050770e0380343d0540d46c04034140781e3280d8ac150351b0100d0511b0f4380341e0540d1dc0403414) witnessBook_valid (by decide)
+private theorem r64_43_42 : RowBound 64 43 42 43 :=
+  rowBound_of_block (width := 10) (data := 0x1dc1c0780000c1905000490030500019c1c00c002601451000098141840000c1c17400050030c8000507500c003281c0e000) witnessBook_valid (by decide)
+private theorem top64_43 : TopBound 64 43 44 := singleTop (joinRows (joinRows (joinRows (joinRows r64_43_0 r64_43_2) (joinRows r64_43_4 (joinRows r64_43_6 r64_43_8))) (joinRows (joinRows r64_43_10 (joinRows r64_43_12 r64_43_14)) (joinRows r64_43_16 (joinRows r64_43_18 r64_43_20)))) (joinRows (joinRows (joinRows r64_43_22 r64_43_24) (joinRows r64_43_26 (joinRows r64_43_28 r64_43_30))) (joinRows (joinRows r64_43_32 (joinRows r64_43_34 r64_43_36)) (joinRows r64_43_38 (joinRows r64_43_40 r64_43_42)))))
+private theorem r64_44_0 : RowBound 64 44 0 2 :=
+  rowBound_of_block (width := 10) (data := 0x0) witnessBook_valid (by decide)
+private theorem r64_44_2 : RowBound 64 44 2 4 :=
+  rowBound_of_block (width := 10) (data := 0x1947c5d) witnessBook_valid (by decide)
+private theorem r64_44_4 : RowBound 64 44 4 6 :=
+  rowBound_of_block (width := 10) (data := 0x431905d00452035ba) witnessBook_valid (by decide)
+private theorem r64_44_6 : RowBound 64 44 6 8 :=
+  rowBound_of_block (width := 10) (data := 0x19034ca0040d46c5d328060083f) witnessBook_valid (by decide)
+private theorem r64_44_8 : RowBound 64 44 8 10 :=
+  rowBound_of_block (width := 10) (data := 0xd67c487005ba149963582621cd61481a73c22) witnessBook_valid (by decide)
+private theorem r64_44_10 : RowBound 64 44 10 12 :=
+  rowBound_of_block (width := 10) (data := 0x1a2201e00428330770644a46d880501e0084e898291c814) witnessBook_valid (by decide)
+private theorem r64_44_12 : RowBound 64 44 12 14 :=
+  rowBound_of_block (width := 10) (data := 0x5d01452004520345210c0d15c3800419050d6078265f8641dd1f065ba) witnessBook_valid (by decide)
+private theorem r64_44_14 : RowBound 64 44 14 16 :=
+  rowBound_of_block (width := 10) (data := 0x199034a1005b841489065f3314f40040d46c431ddc1008741489b01999249ca00923) witnessBook_valid (by decide)
+private theorem r64_44_16 : RowBound 64 44 16 18 :=
+  rowBound_of_block (width := 10) (data := 0x5d4ac06004387241a1d08a21c38004520184a174197045d6e81934c2e0880d064576e85c065dd) witnessBook_valid (by decide)
+private theorem r64_44_18 : RowBound 64 44 18 20 :=
+  rowBound_of_block (width := 10) (data := 0x15e6e9c10058e148c7724146e887004ca2796427dba46c52036050080d1484a0a4b0068870080d5a05203456) witnessBook_valid (by decide)
+private theorem r64_44_20 : RowBound 64 44 20 22 :=
+  rowBound_of_block (width := 10) (data := 0x19050870043f3d04a148140647200414098ca175962d0190051b1905d064a121c5d0651b21cd62c419174d62d01917457) witnessBook_valid (by decide)
+private theorem r64_44_22 : RowBound 64 44 22 24 :=
+  rowBound_of_block (width := 10) (data := 0x43050ca0041a1482265c9210c1e0041449c52098b435843005960882615c8700869171c910c520981e00852098b40984314898008e5) witnessBook_valid (by decide)
+private theorem r64_44_24 : RowBound 64 44 24 26 :=
+  rowBound_of_block (width := 10) (data := 0x190781e004196e82901999065ca00429065587841e07806004ca0a4194acd646cca3591b035880640d72452358b0621963580d2d0b4034ca87cd6) witnessBook_valid (by decide)
+private theorem r64_44_26 : RowBound 64 44 26 28 :=
+  rowBound_of_block (width := 10) (data := 0x1990a4d6004263dc6462c0d0e1ba004521762c2cc293581e004f719052664386e81a0341e0082846ddb26999665990080d65dca069970781e009996649a0351b) witnessBook_valid (by decide)
+private theorem r64_44_28 : RowBound 64 44 28 30 :=
+  rowBound_of_block (width := 10) (data := 0x9f035990040d878e61c91f639e30040d2857b0341934c98005ca064fe034f40640d0045d014066591214996174ea15c38174a1018521740513a29359e087c5d8b4060e05d) witnessBook_valid (by decide)
+private theorem r64_44_30 : RowBound 64 44 30 32 :=
+  rowBound_of_block (width := 10) (data := 0x1234ac5d0049a278d6088c60fc5700452175c155c431762f004cf3582221c3f10c770045d48019220b300a1646c772d0140658e009c90b84a26c5248c19008882cc878b8cc1dc680091b) witnessBook_valid (by decide)
+private theorem r64_44_32 : RowBound 64 44 32 34 :=
+  rowBound_of_block (width := 10) (data := 0x521ddfa004571489a064b024898004647044a0d0197edc100477268297c41a06498004923544a48c43050520e0381481a1481410c38174141485217452148430505206852050520e05d10c5214814) witnessBook_valid (by decide)
+private theorem r64_44_34 : RowBound 64 44 34 36 :=
+  rowBound_of_block (width := 10) (data := 0x2e1905d0042e0345d1900d6e8d6004571751f21c0d174570058e174640ba260b8f40045d3580d1905d15c19050c6008197808721c87064b4008140648721c870b8190085221c1905087318600088721c870651b) witnessBook_valid (by decide)
+private theorem r64_44_36 : RowBound 64 44 36 38 :=
+  rowBound_of_block (width := 10) (data := 0x260346a004521484a47d990981e0040d09852098576391f005992844a034260781e004263282615d991480d0045d21c340e03f775ca019990a01e2c4521a4bf17487148060fd990d0528c02807a1a2c4260185d148690e03f) witnessBook_valid (by decide)
+private theorem r64_44_38 : RowBound 64 44 38 40 :=
+  rowBound_of_block (width := 10) (data := 0x19664060044e34cd6139f8064d600599018d649cc535819004f435a3131406359ba004d33592721cc8359ba0041956026665990081a148220640d7801e0081949cca0981946d8e00968089f3664520641e009273280d329586381900822) witnessBook_valid (by decide)
+private theorem r64_44_40 : RowBound 64 44 40 42 :=
+  rowBound_of_block (width := 10) (data := 0x434ac1e00469170872681410c6800405625db0693a07843004ca590521a45c7cdcf005391a0141481e07828004433297b268d60341e0780d21c2910d96128726580d0697b034430781e358ca0a41a035b810c0d0a41a1c9960781e0780d65829034d6) witnessBook_valid (by decide)
+private theorem r64_44_42 : RowBound 64 44 42 44 :=
+  rowBound_of_block (width := 10) (data := 0x19051ba004195a170174140643800414065961740534c190051b5a019050570e05d005ca14814014326581400419174d615c19050520a4d30082614864064920e077008f417452728193581e009961923219838064f40085d1dc770a5ba0781900864328520e11b) witnessBook_valid (by decide)
+private theorem top64_44 : TopBound 64 44 45 := singleTop (joinRows (joinRows (joinRows (joinRows r64_44_0 r64_44_2) (joinRows r64_44_4 (joinRows r64_44_6 r64_44_8))) (joinRows (joinRows r64_44_10 (joinRows r64_44_12 r64_44_14)) (joinRows r64_44_16 (joinRows r64_44_18 r64_44_20)))) (joinRows (joinRows (joinRows r64_44_22 r64_44_24) (joinRows r64_44_26 (joinRows r64_44_28 r64_44_30))) (joinRows (joinRows r64_44_32 (joinRows r64_44_34 r64_44_36)) (joinRows r64_44_38 (joinRows r64_44_40 r64_44_42)))))
+private theorem r64_45_0 : RowBound 64 45 0 2 :=
+  rowBound_of_block (width := 10) (data := 0x0) witnessBook_valid (by decide)
+private theorem r64_45_2 : RowBound 64 45 2 4 :=
+  rowBound_of_block (width := 10) (data := 0x711b) witnessBook_valid (by decide)
+private theorem r64_45_4 : RowBound 64 45 4 6 :=
+  rowBound_of_block (width := 10) (data := 0xb03c042600e03401) witnessBook_valid (by decide)
+private theorem r64_45_6 : RowBound 64 45 6 8 :=
+  rowBound_of_block (width := 10) (data := 0x34060480012c08018000e04b) witnessBook_valid (by decide)
+private theorem r64_45_8 : RowBound 64 45 8 10 :=
+  rowBound_of_block (width := 10) (data := 0x1c514579118012a45131c17038040101105487) witnessBook_valid (by decide)
+private theorem r64_45_10 : RowBound 64 45 10 12 :=
+  rowBound_of_block (width := 10) (data := 0x2c01e078002644e2c0007a014034000500d0500003414) witnessBook_valid (by decide)
+private theorem r64_45_12 : RowBound 64 45 12 14 :=
+  rowBound_of_block (width := 10) (data := 0x1871380d57815034490100d050381483205001079f60c877144b00c801) witnessBook_valid (by decide)
+private theorem r64_45_14 : RowBound 64 45 14 16 :=
+  rowBound_of_block (width := 10) (data := 0x343212800118040180002ca303800070141dc0005051044000180f038000517b) witnessBook_valid (by decide)
+private theorem r64_45_16 : RowBound 64 45 16 18 :=
+  rowBound_of_block (width := 10) (data := 0x801806280012c0141440e0203802001018f546c0b03c04234b8034c70100d0203502c0f0109f) witnessBook_valid (by decide)
+private theorem r64_45_18 : RowBound 64 45 18 20 :=
+  rowBound_of_block (width := 10) (data := 0x38040100005432144001443205c00010040440012c08034000480d63800050b005c000200d018000344b) witnessBook_valid (by decide)
+private theorem r64_45_20 : RowBound 64 45 20 22 :=
+  rowBound_of_block (width := 10) (data := 0x14034140500d0501403414050140500d05014034140500d0518e638016e887704527258e050013d0ca2789e6388732001) witnessBook_valid (by decide)
+private theorem r64_45_22 : RowBound 64 45 22 24 :=
+  rowBound_of_block (width := 10) (data := 0x51646e000264a2288007241e07800388e238800264c94ac008d0148cc005a097118005ec1c314000504638800314973bc001181c) witnessBook_valid (by decide)
+private theorem r64_45_24 : RowBound 64 45 24 26 :=
+  rowBound_of_block (width := 10) (data := 0x142881c05001044120180f038c3050012c014318110480603c010701446ca22880d328150351b0100d052351dcb0034510540d698040341446cc7) witnessBook_valid (by decide)
+private theorem r64_45_26 : RowBound 64 45 26 28 :=
+  rowBound_of_block (width := 10) (data := 0x3c04078000358e010000203502c000118e138001d004034003d40b03c000700e0340007814638000180602c000380d14400051b8010000180b1d000035b8) witnessBook_valid (by decide)
+private theorem r64_45_28 : RowBound 64 45 28 30 :=
+  rowBound_of_block (width := 10) (data := 0x8034060480d264970508705dee0200d01812035f6264141441721c08034060480d27c0801801261936601421c0e0200102006018490c99f050010380827808018060e001) witnessBook_valid (by decide)
+private theorem r64_45_30 : RowBound 64 45 30 32 :=
+  rowBound_of_block (width := 10) (data := 0x1449e12c0012d3f27800051c1144001449f12c0012c512c000319164fc001dc4e12c0012c170380001011054005bc0d21c0005c0e01000044158d800035161380003804010000544b) witnessBook_valid (by decide)
+private theorem r64_45_32 : RowBound 64 45 32 34 :=
+  rowBound_of_block (width := 10) (data := 0x144fc3227801279b82c0b02784605001144752c0b80dd3f27801194142c0326e1794fc012c07727c14034140500d0501403414050140500d05014034140500d0501405014034140500d0501403414) witnessBook_valid (by decide)
+private theorem r64_45_34 : RowBound 64 45 34 36 :=
+  rowBound_of_block (width := 10) (data := 0x2600d2600003449010000509844c000358e0540028004034006384f1940057815034000100d050002603205000129f60c8001441c0c8002b41463800724972340031c1c19400051c5194000c897144000c81c) witnessBook_valid (by decide)
+private theorem r64_45_36 : RowBound 64 45 36 38 :=
+  rowBound_of_block (width := 10) (data := 0xe0341c0dc1412c040180602c1e0380d3881c0518b010060180b0700e03432078141d0040180602c4e0380d35c141380105051044120180f03801051b111814404110480103c0e138146ac5105001044120180f038c305001) witnessBook_valid (by decide)
+private theorem r64_45_38 : RowBound 64 45 38 40 :=
+  rowBound_of_block (width := 10) (data := 0x1806280002c01412c000217a02000018a238800051ba0380046c0801800281902c0001440e0200002006018000700b03c00234b8034000100d0200002c0f010003880d76c00034083d40003c040780003597010000203502c00011e8) witnessBook_valid (by decide)
+private theorem r64_45_40 : RowBound 64 45 40 42 :=
+  rowBound_of_block (width := 10) (data := 0x170380401001054321440d1443205c0101004044150781e034016e0170380401011054011440d1441e05c0e01001044155ec08034060480d7753f050b005dee0200d01812034e23141446c1772408034060480d2618b050b005d3f0200d018120351b) witnessBook_valid (by decide)
+private theorem r64_45_42 : RowBound 64 45 42 44 :=
+  rowBound_of_block (width := 10) (data := 0x3414050000501403400050140500005014034000500d0500005014034000500d0500003414050000500d050000341405000051d4260000784b1180021c980500019cc719c0012c4b2600067c1421c007249867c0012c4b31400050c607800314673280012c4b) witnessBook_valid (by decide)
+private theorem r64_45_44 : RowBound 64 45 44 45 :=
+  rowBound_of_block (width := 10) (data := 0x1463801260f4728c78e08721c01051c119e374e98e2600146dca87c1446d8e7240127ca1704524318e050013188727867638985c001) witnessBook_valid (by decide)
+private theorem top64_45 : TopBound 64 45 46 := singleTop (joinRows (joinRows (joinRows (joinRows r64_45_0 r64_45_2) (joinRows r64_45_4 (joinRows r64_45_6 r64_45_8))) (joinRows (joinRows r64_45_10 (joinRows r64_45_12 r64_45_14)) (joinRows r64_45_16 (joinRows r64_45_18 r64_45_20)))) (joinRows (joinRows (joinRows r64_45_22 (joinRows r64_45_24 r64_45_26)) (joinRows r64_45_28 (joinRows r64_45_30 r64_45_32))) (joinRows (joinRows r64_45_34 (joinRows r64_45_36 r64_45_38)) (joinRows r64_45_40 (joinRows r64_45_42 r64_45_44)))))
+private theorem r64_46_0 : RowBound 64 46 0 2 :=
+  rowBound_of_block (width := 10) (data := 0x0) witnessBook_valid (by decide)
+private theorem r64_46_2 : RowBound 64 46 2 4 :=
+  rowBound_of_block (width := 10) (data := 0x30001c) witnessBook_valid (by decide)
+private theorem r64_46_4 : RowBound 64 46 4 6 :=
+  rowBound_of_block (width := 10) (data := 0xd000560100d0080d) witnessBook_valid (by decide)
+private theorem r64_46_6 : RowBound 64 46 6 8 :=
+  rowBound_of_block (width := 10) (data := 0xd0000600c0d00006018060e1a6) witnessBook_valid (by decide)
+private theorem r64_46_8 : RowBound 64 46 8 10 :=
+  rowBound_of_block (width := 10) (data := 0x26000d60680d000420700303c060340800c15) witnessBook_valid (by decide)
+private theorem r64_46_10 : RowBound 64 46 10 12 :=
+  rowBound_of_block (width := 10) (data := 0xb00001e034b00000d0f409000260500d0104e008178e40d) witnessBook_valid (by decide)
+private theorem r64_46_12 : RowBound 64 46 12 14 :=
+  rowBound_of_block (width := 10) (data := 0x3000380704c000521380d000031484a0082600c0d5f804034030084a) witnessBook_valid (by decide)
+private theorem r64_46_14 : RowBound 64 46 14 16 :=
+  rowBound_of_block (width := 10) (data := 0xd0000d0340d0000d018060000d0340d0005d050b005c530200d018120345617414) witnessBook_valid (by decide)
+private theorem r64_46_16 : RowBound 64 46 16 18 :=
+  rowBound_of_block (width := 10) (data := 0x60000600c4a00004108030003801806000bd7240d0482e010f673c2e018060183d034128e804) witnessBook_valid (by decide)
+private theorem r64_46_18 : RowBound 64 46 18 20 :=
+  rowBound_of_block (width := 10) (data := 0xd0000603408000152c014001b80340f0000d0204b00003018060340d0080d0340d03403034060080d00c0d) witnessBook_valid (by decide)
+private theorem r64_46_20 : RowBound 64 46 20 22 :=
+  rowBound_of_block (width := 10) (data := 0x640000d01087000170700d000381d414000041900d00038035c90088721c0d15c52128290081a2680d19067034870093a) witnessBook_valid (by decide)
+private theorem r64_46_22 : RowBound 64 46 22 24 :=
+  rowBound_of_block (width := 10) (data := 0x3000520540d0000403414000030780d0001500c330000d0500300061165c900c8721c0d470030981e0981300c0d4a0670340321c61) witnessBook_valid (by decide)
+private theorem r64_46_24 : RowBound 64 46 24 26 :=
+  rowBound_of_block (width := 10) (data := 0x260002605cf40000d018120001c0e0140001709808000060480d0001c05026185d5069c9034420f40d7263b09823098670980d3581a0347f1091d) witnessBook_valid (by decide)
+private theorem r64_46_26 : RowBound 64 46 26 28 :=
+  rowBound_of_block (width := 10) (data := 0xd0002600c260011f018030013403412000042c23d00003018060000d00e3c0000d0340d0340d0080d018060340d0340d0080d0340d034060180d0080d0340d) witnessBook_valid (by decide)
+private theorem r64_46_28 : RowBound 64 46 28 30 :=
+  rowBound_of_block (width := 10) (data := 0xd000060340d0000d0340d0000d034060000d0340d0000d0340d0000d018060000d034030080686da600c041480f00803018060189100cb00085103c03358060180600852) witnessBook_valid (by decide)
+private theorem r64_46_30 : RowBound 64 46 30 32 :=
+  rowBound_of_block (width := 10) (data := 0x4a0005112c0d00077128c50004a1d40d000910344b00219128910023e034510000d12c4b0000d03c0603408764150f41421dc90340f0180d0204c054b00508721c0d03c060340808015) witnessBook_valid (by decide)
+private theorem r64_46_32 : RowBound 64 46 32 34 :=
+  rowBound_of_block (width := 10) (data := 0x3000b0034380000d070b0000030e0520000d00cb0000b00e003000862c0b0000382c00d00003070910500d00ca1034171080319c381481400c040b80d05c03034092844200c0d01056034032840d) witnessBook_valid (by decide)
+private theorem r64_46_34 : RowBound 64 46 34 36 :=
+  rowBound_of_block (width := 10) (data := 0x2e0002e2442e0002e1000d0001a18861002055cc0d0005103457000910a5e50004c034640000d100870004a036190540d008040341419c4a19c0d008150344a0100d050910084a034960540d224040081421c4a) witnessBook_valid (by decide)
+private theorem r64_46_36 : RowBound 64 46 36 38 :=
+  rowBound_of_block (width := 10) (data := 0xd0000d00c0d0000d018030000d0340d0000d0340d000030180d0000d00c0d0000d03403000060340d0000d034640083805c4a0200d018120083819c1419c1719008008060480d0fe3f050b0008530200d018120343800814) witnessBook_valid (by decide)
+private theorem r64_46_38 : RowBound 64 46 38 40 :=
+  rowBound_of_block (width := 10) (data := 0x6000060684a0000412c0f000520180600061098e20001a03c0d00006018060002608c040000f0348f00006018420000304851010b000c4b0180601803034120980400c33268060180387c0d0481c00c1e6f42601803018610341200c04) witnessBook_valid (by decide)
+private theorem r64_46_40 : RowBound 64 46 40 42 :=
+  rowBound_of_block (width := 10) (data := 0xd0000603408000152c0140003d0340f0000d020230001e050290000d03c06000085cc150001404c1e0000f0180d000090540d018060340d0340d0340d0340d034060180d0340d0340d0340d0340d018060340d0340d0340d0340d034060180d0340d) witnessBook_valid (by decide)
+private theorem r64_46_42 : RowBound 64 46 42 44 :=
+  rowBound_of_block (width := 10) (data := 0x30000d0104b000170f40d000031dc140000400c0d0016003403000870500d0003d03417000032c0380001400c040000d05c03000610342600c0d00861128034e04a1880d008f40345209803098ca0096800c631880d68003008f69042600c0d148c50080390052) witnessBook_valid (by decide)
+private theorem r64_46_44 : RowBound 64 46 44 46 :=
+  rowBound_of_block (width := 10) (data := 0x9f000c50540d0000403414000322c00d00015035a60000d050c7000c50355e0000d25c0400014070320000d14415001a60100d001680705d0089a035d90880d0fc57008521749e2cc0d1758e008f43582221c3f15d8e0085d5bc0d1485d908b0008d60880d0fc570351f00968) witnessBook_valid (by decide)
+private theorem top64_46 : TopBound 64 46 47 := singleTop (joinRows (joinRows (joinRows (joinRows r64_46_0 r64_46_2) (joinRows r64_46_4 (joinRows r64_46_6 r64_46_8))) (joinRows (joinRows r64_46_10 (joinRows r64_46_12 r64_46_14)) (joinRows r64_46_16 (joinRows r64_46_18 r64_46_20)))) (joinRows (joinRows (joinRows r64_46_22 (joinRows r64_46_24 r64_46_26)) (joinRows r64_46_28 (joinRows r64_46_30 r64_46_32))) (joinRows (joinRows r64_46_34 (joinRows r64_46_36 r64_46_38)) (joinRows r64_46_40 (joinRows r64_46_42 r64_46_44)))))
+private theorem r64_47_0 : RowBound 64 47 0 2 :=
+  rowBound_of_block (width := 10) (data := 0x0) witnessBook_valid (by decide)
+private theorem r64_47_2 : RowBound 64 47 2 4 :=
+  rowBound_of_block (width := 10) (data := 0x19600c00) witnessBook_valid (by decide)
+private theorem r64_47_4 : RowBound 64 47 4 6 :=
+  rowBound_of_block (width := 10) (data := 0x71740003c010340e) witnessBook_valid (by decide)
+private theorem r64_47_6 : RowBound 64 47 6 8 :=
+  rowBound_of_block (width := 10) (data := 0x60180621c0d048000180301800) witnessBook_valid (by decide)
+private theorem r64_47_8 : RowBound 64 47 8 10 :=
+  rowBound_of_block (width := 10) (data := 0x1520fc000a4b0780001083100c060200502003) witnessBook_valid (by decide)
+private theorem r64_47_10 : RowBound 64 47 10 12 :=
+  rowBound_of_block (width := 10) (data := 0x652c003078061280100c4a0240005004018000203905c00) witnessBook_valid (by decide)
+private theorem r64_47_12 : RowBound 64 47 12 14 :=
+  rowBound_of_block (width := 10) (data := 0x1400c000e008034000480d0640000c01050b0044120180f03801050b0) witnessBook_valid (by decide)
+private theorem r64_47_14 : RowBound 64 47 14 16 :=
+  rowBound_of_block (width := 10) (data := 0x430340e7300816c080180601cb43ac0d038000e0510680016cb4018001144511400) witnessBook_valid (by decide)
+private theorem r64_47_16 : RowBound 64 47 16 18 :=
+  rowBound_of_block (width := 10) (data := 0x601800018060180001806018000180601800018071740303c090304200c06018b001c030480f) witnessBook_valid (by decide)
+private theorem r64_47_18 : RowBound 64 47 18 20 :=
+  rowBound_of_block (width := 10) (data := 0x9901806020f502001144142c04e29806018013d4080440000c061280004803010000149900c000186f03400) witnessBook_valid (by decide)
+private theorem r64_47_20 : RowBound 64 47 20 22 :=
+  rowBound_of_block (width := 10) (data := 0x38050000180c0200000c140e0000e003010000300800c00050011740615999174380bc010b829148380184a1b0015c856) witnessBook_valid (by decide)
+private theorem r64_47_22 : RowBound 64 47 22 24 :=
+  rowBound_of_block (width := 10) (data := 0x3100c6c0441201803038450501e00c142a4110480303c0e0141400c000e0981bc0033440114000641e3c4000c528018005601965800) witnessBook_valid (by decide)
+private theorem r64_47_24 : RowBound 64 47 24 26 :=
+  rowBound_of_block (width := 10) (data := 0x196374000e0d646c000182e46c000e03e220003741946c00659580e400358140fc170a408034060480d10c380504a05dee0200d01812035965c814) witnessBook_valid (by decide)
+private theorem r64_47_26 : RowBound 64 47 26 28 :=
+  rowBound_of_block (width := 10) (data := 0x70f81203c1303001018060182e01c38048010cc0c2c006018060f00104c1203c0003403078005a00800c0001ceb72800038500200000c06018003f80303400) witnessBook_valid (by decide)
+private theorem r64_47_28 : RowBound 64 47 28 30 :=
+  rowBound_of_block (width := 10) (data := 0x6018000680d048000105d29800018060180003412194002641825c00018060f0000480100c060180601803018010180600c060180601801018060180600c060180101803) witnessBook_valid (by decide)
+private theorem r64_47_30 : RowBound 64 47 30 32 :=
+  rowBound_of_block (width := 10) (data := 0x19174032c0093584200cea0642f2c0030184e16c5d00c19024d6108034ac061dcb000c870bc000180602000020110640021c99128000180816c00044870500006418018000208702000) witnessBook_valid (by decide)
+private theorem r64_47_32 : RowBound 64 47 32 34 :=
+  rowBound_of_block (width := 10) (data := 0x4300c0026406484000e4450140000c5d14400018032d0000e07700c002c0055600010c451140000e43050040180c0205205c146583814814010060300865817051961d172050040180c0219605c14) witnessBook_valid (by decide)
+private theorem r64_47_34 : RowBound 64 47 34 36 :=
+  rowBound_of_block (width := 10) (data := 0x14174171c008034010480d064290503805c010200d018120345d0e0014b0170a4080340604801064cd05000050b0044000180f03800050b091000724110480003c0e2d0001944a0500004412018000384005000) witnessBook_valid (by decide)
+private theorem r64_47_36 : RowBound 64 47 36 38 :=
+  rowBound_of_block (width := 10) (data := 0x38034001280816c000180601c007700d03800020380200001807730000340e078000fc080180001d8e1bc00038010e0030e0380e03800c010e0380e0030e0380e00100c060e0380e0030e0010e03800c38018380e0010e038) witnessBook_valid (by decide)
+private theorem r64_47_38 : RowBound 64 47 38 40 :=
+  rowBound_of_block (width := 10) (data := 0x60180601806018060180601806018060180601806018060180601806018060180601806018060180601806018060180000c1203c0003003018000181e00c000480f0c400664060180000c074b40003c03030000180600c0001c0504800) witnessBook_valid (by decide)
+private theorem r64_47_40 : RowBound 64 47 40 42 :=
+  rowBound_of_block (width := 10) (data := 0x19601800020380200000c140240029803018001480800c000505225c00018060200000c11730002c003298000180800c0004406018060e00d04839010b00641a018060199603412658046211b0e406018060680d0484a010b03749d018060183903412) witnessBook_valid (by decide)
+private theorem r64_47_42 : RowBound 64 47 42 44 :=
+  rowBound_of_block (width := 10) (data := 0x3800c040180c0200105c140e03800c1401001030030e0170503800c0105004018030203805c0100c380e01401003030010e01700c000f806078000e0cd1380010c992d0000192b0cc00388430ac001b09921c003e9b810c00470330f8000782b018002d0f546c00) witnessBook_valid (by decide)
+private theorem r64_47_44 : RowBound 64 47 44 46 :=
+  rowBound_of_block (width := 10) (data := 0x11b05000044120180003838050002c0142a4000480603c0046c144c000051ba044000180f03800050b02c0002a4110480003c0e21c0021c010e0520680646c870e001064b41485d220870180146c1965887148191740121c060651b21c380640106887358190185d6e8016585d) witnessBook_valid (by decide)
+private theorem r64_47_46 : RowBound 64 47 46 47 :=
+  rowBound_of_block (width := 10) (data := 0x174033f8000340600c000e02e0500005da30200000c12034001080304c001480800c000480d174000500905c0000c0d018000340321c00) witnessBook_valid (by decide)
+private theorem top64_47 : TopBound 64 47 48 := singleTop (joinRows (joinRows (joinRows (joinRows r64_47_0 (joinRows r64_47_2 r64_47_4)) (joinRows r64_47_6 (joinRows r64_47_8 r64_47_10))) (joinRows (joinRows r64_47_12 (joinRows r64_47_14 r64_47_16)) (joinRows r64_47_18 (joinRows r64_47_20 r64_47_22)))) (joinRows (joinRows (joinRows r64_47_24 (joinRows r64_47_26 r64_47_28)) (joinRows r64_47_30 (joinRows r64_47_32 r64_47_34))) (joinRows (joinRows r64_47_36 (joinRows r64_47_38 r64_47_40)) (joinRows r64_47_42 (joinRows r64_47_44 r64_47_46)))))
+
+theorem span64_40 : TopBound 64 40 48 := (joinTops (joinTops (joinTops top64_40 top64_41) (joinTops top64_42 top64_43)) (joinTops (joinTops top64_44 top64_45) (joinTops top64_46 top64_47)))
+
+end CoverFive.Finite

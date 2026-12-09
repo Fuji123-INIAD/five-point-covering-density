@@ -1,0 +1,393 @@
+{
+  "chunks": [
+    {
+      "compressed_bytes": 527728,
+      "file": "part-00.xz",
+      "first_index": 0,
+      "first_shape": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "last_shape": [
+        117,
+        8,
+        73,
+        85
+      ],
+      "past_last": 378236,
+      "raw_bytes": 888186,
+      "rows": 378236,
+      "sha256": "f471b2ed9a552a4920dae65b4883156cb499c94b9ce577fd2603d9cc741d6adc",
+      "text_bytes": 6814471,
+      "text_sha256": "cf6926adea9fe7bd093accf827f2abae3bafd7cd6c891f6dac54ad87f64bfac0",
+      "witnesses": 921
+    },
+    {
+      "compressed_bytes": 851760,
+      "file": "part-01.xz",
+      "first_index": 378236,
+      "first_shape": [
+        117,
+        8,
+        73,
+        89
+      ],
+      "last_shape": [
+        526,
+        56,
+        151,
+        319
+      ],
+      "past_last": 756472,
+      "raw_bytes": 1306374,
+      "rows": 378236,
+      "sha256": "8ae1d5b1b4e28e7f016baeaca9a5c3ad2b1b42876b1162acaa2a3f3f0e1a9e2f",
+      "text_bytes": 7903386,
+      "text_sha256": "655ddec62f37d03418cff99ce314ea3eae6f3eb2dd3cf8e77aa3830eeef8adb5",
+      "witnesses": 888
+    },
+    {
+      "compressed_bytes": 781104,
+      "file": "part-02.xz",
+      "first_index": 756472,
+      "first_shape": [
+        526,
+        56,
+        179,
+        319
+      ],
+      "last_shape": [
+        873,
+        82,
+        418,
+        664
+      ],
+      "past_last": 1134708,
+      "raw_bytes": 1516320,
+      "rows": 378236,
+      "sha256": "eb7f0e11ea58976787979d3028b624db591e1ebf24fa19d48ac3b7c5b99eb285",
+      "text_bytes": 8447891,
+      "text_sha256": "df138defcddd63ddd99cda2cc74525f20d6aebb1d303cdbf01cda49e43db85a5",
+      "witnesses": 1192
+    },
+    {
+      "compressed_bytes": 779428,
+      "file": "part-03.xz",
+      "first_index": 1134708,
+      "first_shape": [
+        873,
+        82,
+        500,
+        664
+      ],
+      "last_shape": [
+        1116,
+        362,
+        475,
+        641
+      ],
+      "past_last": 1512944,
+      "raw_bytes": 1540629,
+      "rows": 378236,
+      "sha256": "5dbb61734516b125b06310c295152100c429d8e392584ceffefbf03288e99ed0",
+      "text_bytes": 8725202,
+      "text_sha256": "9833447bb59ea3b675636073e60c7eedc8b9ed9829cfacbe9dd7ec6e0df919b9",
+      "witnesses": 1207
+    },
+    {
+      "compressed_bytes": 786172,
+      "file": "part-04.xz",
+      "first_index": 1512944,
+      "first_shape": [
+        1116,
+        362,
+        563,
+        734
+      ],
+      "last_shape": [
+        1317,
+        66,
+        373,
+        944
+      ],
+      "past_last": 1891180,
+      "raw_bytes": 1553459,
+      "rows": 378236,
+      "sha256": "4807a6a190edaa8c204cb060118ef9bb1c93625a13d1ca1eae546c1357b71d18",
+      "text_bytes": 8964725,
+      "text_sha256": "e7422d4a324bb74237c1ec72aeca89e753e863c6dda9c929d2667179fc877a1a",
+      "witnesses": 1248
+    },
+    {
+      "compressed_bytes": 776632,
+      "file": "part-05.xz",
+      "first_index": 1891180,
+      "first_shape": [
+        1317,
+        66,
+        406,
+        505
+      ],
+      "last_shape": [
+        1490,
+        389,
+        803,
+        985
+      ],
+      "past_last": 2269416,
+      "raw_bytes": 1540467,
+      "rows": 378236,
+      "sha256": "6c19e5bee3d750104a42067103cbe6bf064827b540601c2b15df4181a281db85",
+      "text_bytes": 9074883,
+      "text_sha256": "51087536253f362ae490398c4583a494c965b9cc86935de1a01b6931239adc89",
+      "witnesses": 1194
+    },
+    {
+      "compressed_bytes": 774164,
+      "file": "part-06.xz",
+      "first_index": 2269416,
+      "first_shape": [
+        1490,
+        391,
+        503,
+        689
+      ],
+      "last_shape": [
+        1645,
+        432,
+        555,
+        761
+      ],
+      "past_last": 2647652,
+      "raw_bytes": 1543166,
+      "rows": 378236,
+      "sha256": "7c4db07940e22dfcc4d21af39a684535c66f8249b282093fe34a4ffa53e9d098",
+      "text_bytes": 9184639,
+      "text_sha256": "6ee5bd053673f3f15a697e2445ec5df9b41c967d48520fc142c094f9542609b2",
+      "witnesses": 1242
+    },
+    {
+      "compressed_bytes": 770648,
+      "file": "part-07.xz",
+      "first_index": 2647652,
+      "first_shape": [
+        1645,
+        432,
+        555,
+        1090
+      ],
+      "last_shape": [
+        1788,
+        50,
+        397,
+        497
+      ],
+      "past_last": 3025888,
+      "raw_bytes": 1534195,
+      "rows": 378236,
+      "sha256": "a5b15c5fde3138e8327ff19c9cbcca333c05a80381307e08d7aaa15066364e27",
+      "text_bytes": 9276082,
+      "text_sha256": "58774d8959e9a01db1d953ff43e6cc9949165aed5c42e61d870ebdabad18a740",
+      "witnesses": 1272
+    },
+    {
+      "compressed_bytes": 770288,
+      "file": "part-08.xz",
+      "first_index": 3025888,
+      "first_shape": [
+        1788,
+        50,
+        397,
+        944
+      ],
+      "last_shape": [
+        1918,
+        214,
+        745,
+        1173
+      ],
+      "past_last": 3404124,
+      "raw_bytes": 1541269,
+      "rows": 378236,
+      "sha256": "ac34a70efc702f4f594a0d75fa95f85be07e12afc9867baae4ae80e84f400d87",
+      "text_bytes": 9334049,
+      "text_sha256": "69581c3ca228e677c46d44f2dd253ef628b98bd388145b8a473edb7d1a18dcb7",
+      "witnesses": 1241
+    },
+    {
+      "compressed_bytes": 776636,
+      "file": "part-09.xz",
+      "first_index": 3404124,
+      "first_shape": [
+        1918,
+        214,
+        852,
+        1173
+      ],
+      "last_shape": [
+        2042,
+        138,
+        469,
+        1159
+      ],
+      "past_last": 3782360,
+      "raw_bytes": 1543651,
+      "rows": 378236,
+      "sha256": "d8a1ada2a4ef0b6fcfa782c1732a18fd416f7c3876cfb09740a4425a39939bae",
+      "text_bytes": 9409864,
+      "text_sha256": "43f4c61b3d5ef9e087329efae400ec47f0bbb3466816b155a230d31f7ed9227e",
+      "witnesses": 1251
+    },
+    {
+      "compressed_bytes": 780344,
+      "file": "part-10.xz",
+      "first_index": 3782360,
+      "first_shape": [
+        2042,
+        138,
+        607,
+        1159
+      ],
+      "last_shape": [
+        2157,
+        257,
+        924,
+        1695
+      ],
+      "past_last": 4160596,
+      "raw_bytes": 1548845,
+      "rows": 378236,
+      "sha256": "ad0bb4fa68e9badbee8e9e40dd3a1555b3ea58eb23b0e5094e7030b1d0cdb75c",
+      "text_bytes": 9439798,
+      "text_sha256": "8a5e5a8cea844108fd67e1ca39f893eb05c498672232322952ad4c3f5a20698c",
+      "witnesses": 1235
+    },
+    {
+      "compressed_bytes": 777616,
+      "file": "part-11.xz",
+      "first_index": 4160596,
+      "first_shape": [
+        2157,
+        257,
+        950,
+        976
+      ],
+      "last_shape": [
+        2266,
+        510,
+        1572,
+        1643
+      ],
+      "past_last": 4538832,
+      "raw_bytes": 1548246,
+      "rows": 378236,
+      "sha256": "e284ef78f2fee11cc933a063e695f04038758b6f9c41866f8d4366b6849a7005",
+      "text_bytes": 9482804,
+      "text_sha256": "d54bc4b3f155fca5b60f3710ae624177d0d9a1a801c8e344a0fc98bce2354e3c",
+      "witnesses": 1274
+    },
+    {
+      "compressed_bytes": 777596,
+      "file": "part-12.xz",
+      "first_index": 4538832,
+      "first_shape": [
+        2266,
+        511,
+        585,
+        1644
+      ],
+      "last_shape": [
+        2372,
+        518,
+        1595,
+        1704
+      ],
+      "past_last": 4917068,
+      "raw_bytes": 1544919,
+      "rows": 378236,
+      "sha256": "68a116617523f95737d4827bdf4b7149735bb48d48be5f6fc8095603a2df19c3",
+      "text_bytes": 9494968,
+      "text_sha256": "c9c3fa06293549bf3335bc14252070251f42207ac9902083a1a029b30ab55b38",
+      "witnesses": 1223
+    },
+    {
+      "compressed_bytes": 773728,
+      "file": "part-13.xz",
+      "first_index": 4917068,
+      "first_shape": [
+        2372,
+        519,
+        667,
+        1112
+      ],
+      "last_shape": [
+        2472,
+        353,
+        1060,
+        1589
+      ],
+      "past_last": 5295304,
+      "raw_bytes": 1547339,
+      "rows": 378236,
+      "sha256": "56b80460f5d34cc45800d35f65221af7c85ce89af99b457aae51830aa62f832b",
+      "text_bytes": 9520553,
+      "text_sha256": "209dbc0f5778e60c2e0a6a26de71b571a1970280bfa05bd9a5da68a63508b18d",
+      "witnesses": 1227
+    },
+    {
+      "compressed_bytes": 784120,
+      "file": "part-14.xz",
+      "first_index": 5295304,
+      "first_shape": [
+        2472,
+        353,
+        1295,
+        2001
+      ],
+      "last_shape": [
+        2570,
+        129,
+        385,
+        1671
+      ],
+      "past_last": 5673540,
+      "raw_bytes": 1566835,
+      "rows": 378236,
+      "sha256": "64f1f3bcfb2956eaca397557017711dbc514f6efd6ad8f25438f338a346802c3",
+      "text_bytes": 9553385,
+      "text_sha256": "07b2721c4c1287234e0892cf8ee4b4e0d48f4406ef89f9bea13306e9cc35f3f0",
+      "witnesses": 1223
+    },
+    {
+      "compressed_bytes": 781652,
+      "file": "part-15.xz",
+      "first_index": 5673540,
+      "first_shape": [
+        2570,
+        129,
+        449,
+        1414
+      ],
+      "last_shape": [
+        2661,
+        886,
+        1332,
+        1773
+      ],
+      "past_last": 6051776,
+      "raw_bytes": 1568963,
+      "rows": 378236,
+      "sha256": "5181ba0f06073171dcd8c637f61ea43c4a666fb4782acc1fae9b8476e7ae6bde",
+      "text_bytes": 9560423,
+      "text_sha256": "cda6b609825877573bb697b535c6e2e00ccb54d510ec9d9c94360f770598d25e",
+      "witnesses": 1250
+    }
+  ],
+  "compressed_bytes": 12269616,
+  "format": "T20-positive-delta-v1",
+  "rows": 6051776,
+  "text_bytes": 144187123,
+  "text_sha256": "76881319c5c6b8de9d9c61db7ea8d447c1c7e4b37b02ae9e583fa071a60ce19c"
+}

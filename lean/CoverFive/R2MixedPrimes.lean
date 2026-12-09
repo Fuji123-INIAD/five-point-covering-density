@@ -1,0 +1,192 @@
+import CoverFive.R2Primes.MixedD37
+import CoverFive.R2Primes.MixedD41
+import CoverFive.R2Primes.MixedD43
+import CoverFive.R2Primes.MixedD47
+import CoverFive.R2Primes.MixedD53
+import CoverFive.R2Primes.MixedD59
+import CoverFive.R2Primes.MixedD61
+import CoverFive.R2Primes.MixedD67
+import CoverFive.R2Primes.MixedD71
+import CoverFive.R2Primes.MixedD73
+import CoverFive.R2Primes.MixedD79
+import CoverFive.R2Primes.MixedD83
+import CoverFive.R2Primes.MixedD89
+import CoverFive.R2Primes.MixedD97
+import CoverFive.R2Primes.MixedD101
+import CoverFive.R2Primes.MixedD103
+import CoverFive.R2Primes.MixedD107
+import CoverFive.R2Primes.MixedD109
+import CoverFive.R2Primes.MixedD113
+import CoverFive.R2Primes.MixedD127
+import CoverFive.R2Primes.MixedD131
+import CoverFive.R2Primes.MixedD137
+import CoverFive.R2Primes.MixedD139
+import CoverFive.R2Primes.MixedD149
+import CoverFive.R2Primes.MixedD151
+import CoverFive.R2Primes.MixedD157
+import CoverFive.R2Primes.MixedD163
+import CoverFive.R2Primes.MixedD167
+import CoverFive.R2Primes.MixedD173
+import CoverFive.R2Primes.MixedD179
+import CoverFive.R2Primes.MixedD181
+import CoverFive.R2Primes.MixedD191
+import CoverFive.R2Primes.MixedD193
+import CoverFive.R2Primes.MixedD197
+import CoverFive.R2Primes.MixedD199
+import CoverFive.R2Primes.MixedD211
+import CoverFive.R2Primes.MixedD223
+import CoverFive.R2Primes.MixedD227
+import CoverFive.R2Primes.MixedD229
+import CoverFive.R2Primes.MixedD233
+import CoverFive.R2Primes.MixedD239
+import CoverFive.R2Primes.MixedD241
+import CoverFive.R2Primes.MixedD251
+import CoverFive.R2Primes.MixedD257
+import CoverFive.R2Primes.MixedD263
+import CoverFive.R2Primes.MixedD269
+import CoverFive.R2Primes.MixedD271
+import CoverFive.R2Primes.MixedD277
+import CoverFive.R2Primes.MixedD281
+import CoverFive.R2Primes.MixedD283
+import CoverFive.R2Primes.MixedD293
+import CoverFive.R2Primes.MixedD307
+import CoverFive.R2Primes.MixedD313
+import CoverFive.R2Primes.MixedD317
+import CoverFive.R2Primes.MixedD331
+import CoverFive.R2Primes.MixedD337
+import CoverFive.R2Primes.MixedD347
+import CoverFive.R2Primes.MixedD349
+import CoverFive.R2Primes.MixedD353
+import CoverFive.R2Primes.MixedD359
+import CoverFive.R2Primes.MixedD367
+import CoverFive.R2Primes.MixedD373
+import CoverFive.R2Primes.MixedD379
+import CoverFive.R2Primes.MixedD383
+import CoverFive.R2Primes.MixedD389
+import CoverFive.R2Primes.MixedD401
+import CoverFive.R2Primes.MixedD409
+import CoverFive.R2Primes.MixedD419
+import CoverFive.R2Primes.MixedD421
+import CoverFive.R2Primes.MixedD433
+import CoverFive.R2Primes.MixedD443
+import CoverFive.R2Primes.MixedD449
+import CoverFive.R2Primes.MixedD457
+import CoverFive.R2Primes.MixedD487
+import CoverFive.R2Primes.MixedD491
+import CoverFive.R2Primes.MixedD499
+import CoverFive.R2Primes.MixedD503
+import CoverFive.R2Primes.MixedD521
+import CoverFive.R2Primes.MixedD541
+import CoverFive.R2Primes.MixedD563
+import CoverFive.R2Primes.MixedD569
+import CoverFive.R2Primes.MixedD571
+import CoverFive.R2Primes.MixedD577
+import CoverFive.R2Primes.MixedD601
+import CoverFive.R2Primes.MixedD631
+import CoverFive.R2Primes.MixedD641
+import CoverFive.R2Primes.MixedD643
+import CoverFive.R2Primes.MixedD701
+import CoverFive.R2Primes.MixedD733
+import CoverFive.R2Primes.MixedD811
+
+namespace CoverFive.R2Prime
+
+private def mixedEntries : List Entry := [
+  ⟨37, MixedD37.full_diameter⟩,
+  ⟨41, MixedD41.full_diameter⟩,
+  ⟨43, MixedD43.full_diameter⟩,
+  ⟨47, MixedD47.full_diameter⟩,
+  ⟨53, MixedD53.full_diameter⟩,
+  ⟨59, MixedD59.full_diameter⟩,
+  ⟨61, MixedD61.full_diameter⟩,
+  ⟨67, MixedD67.full_diameter⟩,
+  ⟨71, MixedD71.full_diameter⟩,
+  ⟨73, MixedD73.full_diameter⟩,
+  ⟨79, MixedD79.full_diameter⟩,
+  ⟨83, MixedD83.full_diameter⟩,
+  ⟨89, MixedD89.full_diameter⟩,
+  ⟨97, MixedD97.full_diameter⟩,
+  ⟨101, MixedD101.full_diameter⟩,
+  ⟨103, MixedD103.full_diameter⟩,
+  ⟨107, MixedD107.full_diameter⟩,
+  ⟨109, MixedD109.full_diameter⟩,
+  ⟨113, MixedD113.full_diameter⟩,
+  ⟨127, MixedD127.full_diameter⟩,
+  ⟨131, MixedD131.full_diameter⟩,
+  ⟨137, MixedD137.full_diameter⟩,
+  ⟨139, MixedD139.full_diameter⟩,
+  ⟨149, MixedD149.full_diameter⟩,
+  ⟨151, MixedD151.full_diameter⟩,
+  ⟨157, MixedD157.full_diameter⟩,
+  ⟨163, MixedD163.full_diameter⟩,
+  ⟨167, MixedD167.full_diameter⟩,
+  ⟨173, MixedD173.full_diameter⟩,
+  ⟨179, MixedD179.full_diameter⟩,
+  ⟨181, MixedD181.full_diameter⟩,
+  ⟨191, MixedD191.full_diameter⟩,
+  ⟨193, MixedD193.full_diameter⟩,
+  ⟨197, MixedD197.full_diameter⟩,
+  ⟨199, MixedD199.full_diameter⟩,
+  ⟨211, MixedD211.full_diameter⟩,
+  ⟨223, MixedD223.full_diameter⟩,
+  ⟨227, MixedD227.full_diameter⟩,
+  ⟨229, MixedD229.full_diameter⟩,
+  ⟨233, MixedD233.full_diameter⟩,
+  ⟨239, MixedD239.full_diameter⟩,
+  ⟨241, MixedD241.full_diameter⟩,
+  ⟨251, MixedD251.full_diameter⟩,
+  ⟨257, MixedD257.full_diameter⟩,
+  ⟨263, MixedD263.full_diameter⟩,
+  ⟨269, MixedD269.full_diameter⟩,
+  ⟨271, MixedD271.full_diameter⟩,
+  ⟨277, MixedD277.full_diameter⟩,
+  ⟨281, MixedD281.full_diameter⟩,
+  ⟨283, MixedD283.full_diameter⟩,
+  ⟨293, MixedD293.full_diameter⟩,
+  ⟨307, MixedD307.full_diameter⟩,
+  ⟨313, MixedD313.full_diameter⟩,
+  ⟨317, MixedD317.full_diameter⟩,
+  ⟨331, MixedD331.full_diameter⟩,
+  ⟨337, MixedD337.full_diameter⟩,
+  ⟨347, MixedD347.full_diameter⟩,
+  ⟨349, MixedD349.full_diameter⟩,
+  ⟨353, MixedD353.full_diameter⟩,
+  ⟨359, MixedD359.full_diameter⟩,
+  ⟨367, MixedD367.full_diameter⟩,
+  ⟨373, MixedD373.full_diameter⟩,
+  ⟨379, MixedD379.full_diameter⟩,
+  ⟨383, MixedD383.full_diameter⟩,
+  ⟨389, MixedD389.full_diameter⟩,
+  ⟨401, MixedD401.full_diameter⟩,
+  ⟨409, MixedD409.full_diameter⟩,
+  ⟨419, MixedD419.full_diameter⟩,
+  ⟨421, MixedD421.full_diameter⟩,
+  ⟨433, MixedD433.full_diameter⟩,
+  ⟨443, MixedD443.full_diameter⟩,
+  ⟨449, MixedD449.full_diameter⟩,
+  ⟨457, MixedD457.full_diameter⟩,
+  ⟨487, MixedD487.full_diameter⟩,
+  ⟨491, MixedD491.full_diameter⟩,
+  ⟨499, MixedD499.full_diameter⟩,
+  ⟨503, MixedD503.full_diameter⟩,
+  ⟨521, MixedD521.full_diameter⟩,
+  ⟨541, MixedD541.full_diameter⟩,
+  ⟨563, MixedD563.full_diameter⟩,
+  ⟨569, MixedD569.full_diameter⟩,
+  ⟨571, MixedD571.full_diameter⟩,
+  ⟨577, MixedD577.full_diameter⟩,
+  ⟨601, MixedD601.full_diameter⟩,
+  ⟨631, MixedD631.full_diameter⟩,
+  ⟨641, MixedD641.full_diameter⟩,
+  ⟨643, MixedD643.full_diameter⟩,
+  ⟨701, MixedD701.full_diameter⟩,
+  ⟨733, MixedD733.full_diameter⟩,
+  ⟨811, MixedD811.full_diameter⟩]
+
+def mixedDiameters := mixedEntries.map Entry.diameter
+
+theorem mixed_periodic {S : Finite.Shape} (h : S.d ∈ mixedDiameters)
+    (ha : 0<S.a) (hab : S.a<S.b) (hbc : S.b<S.c) (hcd : S.c<S.d) :
+    PeriodicBound S.points := fromEntries mixedEntries h ha hab hbc hcd
+
+end CoverFive.R2Prime

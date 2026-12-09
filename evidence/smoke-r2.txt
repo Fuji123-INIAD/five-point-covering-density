@@ -1,0 +1,54 @@
+T28-R2 lightweight verification in a clean Linux export, 2026-12-09 JST
+Source Git tree before recording this log: 71deef061c649e8d7fbb7dba156d968d742378cf
+Commands: python3 verification/check_package.py; bash verification/smoke.sh
+Exit status: 0
+
+states=256 edges=496 potential_span=24 period=11 centers=(0, 1, 6)
+186 package file checksums OK
+16 compressed witness checksums OK
+valid generation: exit 0
+valid stream: exit 0
+valid CRLF: exit 0
+valid final row at EOF: exit 0
+32-bit period wrap: exit 1
+32-bit label wrap: exit 1
+64-bit overflow: exit 1
+negative mask: exit 1
+signed positive mask: exit 1
+partially numeric mask: exit 1
+out-of-period mask bit: exit 1
+excessive density: exit 1
+uncovered residue: exit 1
+wrong order: exit 1
+split row: exit 1
+missing row: exit 1
+surplus row: exit 1
+surplus field: exit 1
+certify limit 4junk: exit 2
+certify limit +4: exit 2
+certify limit -4: exit 2
+certify limit 4294967300: exit 2
+certify limit 99999999999999999999: exit 2
+certify limit 3: exit 2
+certify limit 2662: exit 2
+verify limit 4junk: exit 2
+verify limit +4: exit 2
+verify limit -4: exit 2
+verify limit 4294967300: exit 2
+verify limit 99999999999999999999: exit 2
+verify limit 3: exit 2
+verify limit 2662: exit 2
+valid catalogue: exit 0
+trailing +: exit 1
+out-of-range terminal period: exit 1
+out-of-range mask: exit 1
+catalogue negative mask: exit 1
+catalogue missing mask: exit 1
+catalogue extra field: exit 1
+catalogue invalid density: exit 1
+catalogue insufficient coverage: exit 1
+generator final flush, d=4: exit 1
+generator final flush, d=10: exit 1
+generator buffered write, d=20: exit 1
+stream summary flush: exit 1
+catalogue summary flush: exit 1

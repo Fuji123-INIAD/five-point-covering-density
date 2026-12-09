@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+/witnesses.txt
+/derived-palette.txt
+/lean/.lake/
+/lean/CoverFive/R2Primes/
+/lean/CoverFive/R2SignedFamily/
+/lean/CoverFive/R2Grid/
+/lean/CoverFive/R2PrimeMixed/
+/lean/CoverFive/R2PrimeD*.lean
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/*.synctex.gz

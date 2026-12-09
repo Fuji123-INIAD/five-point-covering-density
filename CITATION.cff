@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical preprint using preferred-citation. Cite a Git commit when referring to a particular snapshot of the reproducibility package."
+title: "The worst covering density of a five-point subset of the integers"
+type: software
+authors:
+  - given-names: Yuki
+    family-names: Fujita
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0006-0581-6828"
+version: "1.0.0"
+repository-code: "https://github.com/Fuji123-INIAD/five-point-covering-density"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "Reproducibility package for a human-supervised AI-driven mathematical preprint on sharp five-point covering density. AI systems performed the overwhelming majority of the substantive research. The code and Lean sources use MIT. The manuscript, documentation, certificates, and computation data use CC BY 4.0, to the extent of the rights the author can license."
+preferred-citation:
+  type: unpublished
+  status: preprint
+  title: "The worst covering density of a five-point subset of the integers"
+  authors:
+    - given-names: Yuki
+      family-names: Fujita
+      affiliation: Independent Researcher
+      orcid: "https://orcid.org/0009-0006-0581-6828"
+  version: "1.0.0"
+  url: "https://github.com/Fuji123-INIAD/five-point-covering-density/blob/main/paper/five-point-covering.pdf"
+  license: CC-BY-4.0
+  abstract: "Human-supervised AI-driven mathematical preprint on the sharp covering density 3/11. AI systems performed the overwhelming majority of the substantive research. The preprint has not undergone human expert peer review."
