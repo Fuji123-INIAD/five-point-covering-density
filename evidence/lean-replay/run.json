@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "completed_utc": "2026-12-09T21:54:00Z",
+  "completed_jst": "2026-12-10T06:54:00+09:00",
+  "replay_started_utc": "2026-12-09T00:26:53Z",
+  "post_replay_audit_started_utc": "2026-12-09T21:50:35Z",
+  "lean": {
+    "version": "4.19.0",
+    "platform": "x86_64-unknown-linux-gnu",
+    "revision": "6caaee842e94"
+  },
+  "dependency_revisions": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+  },
+  "checker": {
+    "revision": "e11f65c651edd58d68ba260015d2bfde5102cd7f",
+    "mode": "--fresh",
+    "root": "CoverFive.R2Main",
+    "import_wrapper": "T20R2IndependentFreshImport",
+    "scope": "Eligible declarations in the transitive import closure of the root, re-added to a fresh Lean kernel environment.",
+    "saved_olean_input": true,
+    "full_project_recompilation": false,
+    "wall_seconds": 76983.495,
+    "user_seconds": 9281.409,
+    "system_seconds": 67678.243,
+    "peak_rss_kib": 14189164
+  },
+  "proof_source_revision": "6e1298bab8607a8f67a3e04d85191d9470904325",
+  "original_ci": {
+    "run": 48038507653,
+    "attempt": 1
+  },
+  "input_snapshot": {
+    "project_olean_count": 13811,
+    "manifest_sha256": "47a57a3632a2e72822f30bdcc64bf8047fc668e3f7ac81f9c47d03aac1d803e7",
+    "ci_matched_objects": {
+      "R2PrimeFrontier": {
+        "bytes": 120112,
+        "sha256": "0211f14846cd5d0b68051f1d04972944f389b7e33384dee617d209fb760cad27"
+      },
+      "R2SignedBand": {
+        "bytes": 4306064,
+        "sha256": "79bd4a7577027ab5dfd27a605fb6816a1901e595656801639cf0259e118826ed"
+      },
+      "R2GridBand": {
+        "bytes": 1213432,
+        "sha256": "1e8563925f86b50c9b6212ff26e90a28948266108ec8028bfc7f6ccdef407d6c"
+      },
+      "R2Main": {
+        "bytes": 65696,
+        "sha256": "7bd88a9eedeb8c0976024ad10092af21a25198051969848f933374d0ac87f83c"
+      }
+    }
+  },
+  "post_replay_audit": {
+    "exact_type_targets": [
+      "CoverFive.universalPeriodicUpper",
+      "CoverFive.fivePointMaximum",
+      "CoverFive.bjrFivePointMaximum"
+    ],
+    "declaration_count": 11,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sha256": "bf6782b2fbec1b197fca4721cbb0703c10584b36c2bd48fca5472d0dee150fea",
+    "byte_identical_to_original_ci": true
+  }
+}

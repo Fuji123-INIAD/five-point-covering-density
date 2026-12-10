@@ -14,7 +14,10 @@
 \author{Yuki Fujita\\[0.25em]
   \small Independent Researcher\\[-0.05em]
   \small \href{https://orcid.org/0009-0006-0581-6828}{ORCID 0009-0006-0581-6828}}
-\date{\small Preprint \quad\textbullet\quad Version 1.0.0}
+% Insert the reserved Zenodo version DOI here when available.
+\newcommand*{\preprintdoi}{}
+\date{\small Preprint \quad\textbullet\quad Version 1.0.0%
+  \ifx\preprintdoi\empty\else\\[0.25em]\href{https://doi.org/\preprintdoi}{DOI \preprintdoi}\fi}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -169,7 +172,7 @@ The Lean statement \nolinkurl{CoverFive.universalPeriodicUpper} quantifies over 
 
 Lean uses the analytic cutoff $2651$ proved above. It checks small diameters $4$ through $32$ with fixed proofs, then covers the rest of $33$ through $2650$ using a certified partition with 372 prime cases, 1,593 signed-residue composite cases, 645 composite cases involving checks in the original integer coordinates, and eight separately treated diameters. The finite proof checks primitivity and reflection. It checks all original configurations represented by each residue pair, as illustrated by the diameter-33 regression. The final Lean theorem checks the diameter labels carried by the proofs against the partition. Section 5 checks diameters through $2661$ in C++. Its compact verifier searches a catalogue of 454 period-mask pairs. Its full generator records a period and center mask for each of the 6,051,776 residual rows. For the composite cases that use original integer coordinates, the Lean reconstruction reads a compressed copy of this same full stream from \nolinkurl{lean/certificates/packed/}. The rows supply candidates whose coverage is proved in Lean.
 
-The recorded Lean 4.19.0 campaign finished with the three unconditional target types and eleven transitive axiom checks. Each of those declarations depends on \nolinkurl{propext}, \nolinkurl{Classical.choice} and \nolinkurl{Quot.sound}. Of 2,238 composite diameters, the campaign compiled 1,217 from source and imported verified, previously kernel-checked proof objects for 1,021. On 9 December 2026 the separate fresh \nolinkurl{lean4checker} replay was observed running. Its final outcome is unconfirmed. The Lean types, axiom output, certificates and build instructions are available in the companion repository.
+The recorded Lean 4.19.0 campaign finished with the three unconditional target types and eleven transitive axiom checks. Each of those declarations depends on \nolinkurl{propext}, \nolinkurl{Classical.choice} and \nolinkurl{Quot.sound}. Of 2,238 composite diameters, the campaign compiled 1,217 from source and imported verified, previously kernel-checked proof objects for 1,021. The independent \nolinkurl{lean4checker} run rechecked \nolinkurl{CoverFive.R2Main} and its eligible transitive imports from saved \nolinkurl{.olean} files in a fresh kernel. It ended on 10 December 2026 at 06:54 JST (exit code 0), after exact-type and axiom checks. The companion repository gives the replay record and the separate build-from-source procedure.
 \begin{center}\small\url{https://github.com/Fuji123-INIAD/five-point-covering-density}\end{center}
 
 

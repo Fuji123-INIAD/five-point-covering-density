@@ -1,0 +1,12 @@
+Fresh checker output:
+replaying T20R2IndependentFreshImport with --fresh
+
+Final run driver output:
+2026-12-09T00:26:53Z replay-fresh
+FRESH {"mode": "fresh", "root": "CoverFive.R2Main", "checker": "e11f65c651edd58d68ba260015d2bfde5102cd7f", "seconds": 76983.495, "user_s": 9281.409, "sys_s": 67678.243, "peak_rss_kib": 14189164}
+CoverFive.fivePointMaximum : CoverFive.FivePointMaximum
+'CoverFive.fivePointMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+REVIEW_PROOF unique_nodes=3 tree_nodes=3
+2026-12-09T21:50:35Z audit-eleven-declarations
+2026-12-09T21:54:00Z complete
+2026-12-09T21:54:00Z complete exit=0

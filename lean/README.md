@@ -26,7 +26,7 @@ lake env lean -j1 r2/CoverageControl.lean
 
 ## Fresh upstream replay
 
-After the source build, the following uses pinned lean4checker revision `e11f65c651edd58d68ba260015d2bfde5102cd7f`. It re-adds the declarations in the import closure to a fresh environment using the Lean kernel. It treats axioms as axioms and skips unsafe and partial declarations. Run the exact-type and transitive axiom audit above alongside this check.
+Given proof objects from a source build or the corresponding saved snapshot, the following uses pinned lean4checker revision `e11f65c651edd58d68ba260015d2bfde5102cd7f`. It re-adds the declarations in the import closure to a fresh environment using the Lean kernel. It treats axioms as axioms and skips unsafe and partial declarations. Run the exact-type and transitive axiom audit above alongside this check.
 
 ```sh
 checker="$PWD/.lake/review-tools/lean4checker-4.19"
@@ -36,4 +36,4 @@ python3 r2/review.py fresh --checker "$checker" \
   --maximum --out "$PWD/.lake/review-fresh"
 ```
 
-The project retains the checked proof architecture and the kernel trust boundary of the fixed source. The lightweight package check in the root README is suitable for routine CI.
+The recorded independent replay completed on 10 December 2026. It used copies of saved proof objects in a fresh kernel. The source build above regenerates inputs and recompiles the Lean project. [Independent replay record](../evidence/lean-replay/README.md) The lightweight package check in the root README is suitable for routine CI.
