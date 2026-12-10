@@ -23,6 +23,7 @@ preferred-citation:
       affiliation: Independent Researcher
       orcid: "https://orcid.org/0009-0006-0581-6828"
   version: "1.0.0"
+  doi: "10.5281/zenodo.25030967"
   url: "https://github.com/Fuji123-INIAD/five-point-covering-density/blob/main/paper/five-point-covering.pdf"
   license: CC-BY-4.0
   abstract: "Human-supervised AI-driven mathematical preprint on the sharp covering density 3/11. AI systems performed the overwhelming majority of the substantive research. The independent Lean kernel replay completed successfully from saved proof objects. The preprint has not undergone human expert peer review."

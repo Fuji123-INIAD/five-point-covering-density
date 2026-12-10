@@ -1,6 +1,6 @@
 # The worst covering density of a five-point subset of the integers
 
-**Yuki Fujita** · Independent Researcher · Preprint, version 1.0.0. [ORCID](https://orcid.org/0009-0006-0581-6828)
+**Yuki Fujita** · Independent Researcher · Preprint, version 1.0.0. [ORCID](https://orcid.org/0009-0006-0581-6828) · [Version DOI 10.5281/zenodo.25030967](https://doi.org/10.5281/zenodo.25030967)
 
 **Abstract.** Every five-element set of integers admits a periodic translational cover of $\mathbb Z$ with center density at most $3/11$. This universal upper bound matches the known density of $\{0,1,3,4,8\}$ and settles the five-point case of Bollobás, Janson and Riordan's Question 5.7. We lift integer sets to the plane, project four-point tilings through a strip, and check the remaining bounded diameters. A Lean 4 proof establishes the same one-dimensional theorem, including its finite-interval formulation, using a different finite reduction. In higher dimensions, four-point tilings give noncollinear five-point sets optimal covering density at most $1/4$, while collinear sets reduce to one dimension. Thus the worst efficiency is $11/15$ in every dimension, in agreement with the projection principle of Schmidt and Tuller. These higher-dimensional conclusions lie outside the Lean formalization. This is human-supervised AI-driven research. AI systems carried out the overwhelming majority of the substantive work. The note has not undergone human expert peer review.
 

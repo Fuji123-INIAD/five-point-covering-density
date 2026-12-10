@@ -2,6 +2,7 @@
   "title": "The worst covering density of a five-point subset of the integers",
   "description": "Mathematical preprint on the sharp covering density 3/11 for five-point subsets of the integers. The work is the product of human-supervised AI-driven research. AI systems carried out the overwhelming majority of the substantive research, including literature review, mathematical discovery, proof construction, adversarial review, Lean formalization, and writing. Yuki Fujita set the objectives, selected the research direction, allocated resources, supervised the work, and is responsible for approval and publication. The independent Lean kernel replay completed successfully from saved proof objects. The preprint has not undergone human expert peer review. The deposit includes the manuscript, certificates and verification evidence under CC BY 4.0 to the extent Yuki Fujita can license the relevant rights. The companion GitHub release provides proof and verifier source code under its own license.",
   "version": "1.0.0",
+  "doi": "10.5281/zenodo.25030967",
   "upload_type": "publication",
   "publication_type": "preprint",
   "creators": [
